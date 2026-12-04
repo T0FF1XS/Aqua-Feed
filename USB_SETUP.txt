@@ -1,0 +1,7 @@
+1. Flash src/Iot.cpp to the ESP32 (PlatformIO upload).
+2. Close the PlatformIO Serial Monitor.
+3. pip install pyserial requests
+4. Keep Apache + MySQL running in XAMPP.
+5. In this folder run:  python bridge.py
+6. Keep the ESP32 plugged in by USB and bridge.py running.
+If the COM port differs, change PORT in bridge.py.
