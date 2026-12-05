@@ -35,7 +35,11 @@ CREATE TABLE IF NOT EXISTS `devices` (
 CREATE TABLE IF NOT EXISTS `sensor_readings` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `device_id` INT UNSIGNED NOT NULL,
+<<<<<<< HEAD
   `water_level` DECIMAL(5,2) NULL DEFAULT NULL,
+=======
+  `water_level` DECIMAL(5,2) NOT NULL,
+>>>>>>> ac23a01fe795d67f3bd671e9e7d93db5066f1d06
   `temperature` DECIMAL(5,2) NOT NULL,
   `ph_level` DECIMAL(4,2) NULL DEFAULT NULL,
   `recorded_at` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
